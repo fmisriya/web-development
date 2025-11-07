@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure a sensible default background and text color so the app isn't purely black
+	 if Tailwind layers fail to compile for some reason. This will be overridden by
+	 Tailwind utility classes when they are available. */
+@layer base {
+	html, body {
+		height: 100%;
+	}
+	body {
+		@apply bg-white text-gray-900;
+		margin: 0;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+}
